@@ -1,0 +1,6 @@
+{
+  "name": "learning-journal",
+  "displayName": "Learning Journal",
+  "description": "An Agent Skill that turns your AI sessions (coding, debugging, architecture, or system setup) into a structured, modular Markdown learning journal.",
+  "version": "1.0.0"
+}
